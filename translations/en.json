@@ -1,8 +1,8 @@
 {
     "services": {
-        "dummy": {
-            "name": "Dummy Service",
-            "description": "A dummy service for testing purposes."
+        "send_webhook": {
+            "name": "Send webhook",
+            "description": "Sign and send a Standard Webhooks request."
         }
     }
 }

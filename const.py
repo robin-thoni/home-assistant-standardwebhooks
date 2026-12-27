@@ -5,4 +5,4 @@ _LOGGER = logging.getLogger(__package__)
 DOMAIN = "standardwebhooks"
 DEFAULT_NAME = "Standard Webhooks"
 
-SERVICE_DUMMY = "dummy"
+SERVICE_SEND_WEBHOOK = "send_webhook"

@@ -1,1 +1,30 @@
-dummy:
+send_webhook:
+  name: Send webhook
+  description: Sign and send a Standard Webhooks request.
+  fields:
+    url:
+      name: URL
+      description: Destination URL for the webhook POST request.
+      required: true
+      selector:
+        text:
+          type: url
+    secret:
+      name: Secret
+      description: Base64 encoded signing key, optionally prefixed with whsec_.
+      required: true
+      selector:
+        text:
+          type: password
+    body:
+      name: Body
+      description: JSON payload to send and sign.
+      required: true
+      selector:
+        object: {}
+    webhook_id:
+      name: Webhook ID
+      description: Unique message ID. Generated automatically if omitted.
+      required: false
+      selector:
+        text: {}
