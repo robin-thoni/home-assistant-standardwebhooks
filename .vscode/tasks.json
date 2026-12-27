@@ -1,0 +1,30 @@
+{
+    // See https://go.microsoft.com/fwlink/?LinkId=733558
+    // for the documentation about the tasks.json format
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "deploy:ssh",
+            "type": "shell",
+            "command": "rsync --rsync-path=\"sudo rsync\" -avz --no-perms --no-owner --no-group --no-times --delete --exclude='.git' --exclude='.vscode' --exclude='*.pyc' ./ hassio@hass-vrt01.cambridge.rthoni.com:/config/custom_components/standardwebhooks/",
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        }
+        ,
+        {
+            "label": "deploy_and_restart:ssh",
+            "type": "shell",
+            "dependsOn": "deploy:ssh",
+            "dependsOrder": "sequence",
+            "command": "ssh hassio@hass-vrt01.cambridge.rthoni.com \". /etc/profile.d/homeassistant.sh && ha core restart\"",
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        }
+    ]
+}

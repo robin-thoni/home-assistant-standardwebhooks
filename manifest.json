@@ -1,0 +1,12 @@
+{
+  "domain": "standardwebhooks",
+  "name": "Standard Webhooks",
+  "codeowners": ["@robin-thoni"],
+  "config_flow": true,
+  "documentation": "https://github.com/robin-thoni/home-assistant-standardwebhooks",
+  "iot_class": "cloud_push",
+  "issue_tracker": "https://github.com/robin-thoni/home-assistant-standardwebhooks/issues",
+  "single_config_entry": true,
+  "requirements": ["standardwebhooks~=1.4.2"],
+  "version": "0.1.0"
+}
